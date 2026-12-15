@@ -1,0 +1,10 @@
+DirectoryIndex public/index.php
+
+RewriteEngine On
+RewriteBase /online_shop/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+
+RewriteRule ^(.*)$ public/index.php?page=$1 [L,QSA]

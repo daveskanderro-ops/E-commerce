@@ -1,0 +1,226 @@
+:root {
+    color-scheme: light;
+    --ink: #172033;
+    --muted: #788197;
+    --line: #e8ebf1;
+    --surface: #ffffff;
+    --background: #f5f7fb;
+    --accent: #6157e8;
+    --accent-soft: #eeedff;
+    --error: #b42318;
+    --error-background: #fff1f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background:
+        radial-gradient(ellipse at 50% 0, rgb(97 87 232 / 8%), transparent 42%),
+        var(--background);
+    color: var(--ink);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.login-page {
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    padding: 28px 18px;
+}
+
+.login-card {
+    width: min(100%, 430px);
+    padding: 36px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+    box-shadow: 0 12px 40px rgb(23 32 51 / 7%);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: fit-content;
+    margin-bottom: 40px;
+    color: var(--ink);
+    font-size: 17px;
+    font-weight: 750;
+    letter-spacing: -0.4px;
+    text-decoration: none;
+}
+
+.brand-mark {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    border-radius: 11px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 18px;
+}
+
+.login-heading {
+    margin-bottom: 26px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 29px;
+    letter-spacing: -1px;
+}
+
+.intro {
+    margin: 9px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+}
+
+label {
+    margin-top: 8px;
+    color: #4b5568;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    height: 46px;
+    padding: 0 13px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgb(97 87 232 / 13%);
+}
+
+button {
+    min-height: 46px;
+    margin-top: 12px;
+    border: 0;
+    border-radius: 9px;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 650;
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+button:hover {
+    background: #5147d5;
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+button:focus-visible {
+    outline: 3px solid rgb(97 87 232 / 30%);
+    outline-offset: 3px;
+}
+
+.error-message {
+    margin: 18px 0 0;
+    padding: 11px 13px;
+    border: 1px solid #ffd4d0;
+    border-radius: 9px;
+    background: var(--error-background);
+    color: var(--error);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 28px 22px;
+    }
+
+    .brand {
+        margin-bottom: 32px;
+    }
+}
+
+.login-card.compact {
+    width: min(100%, 520px);
+    padding: 26px 30px;
+}
+
+.compact .brand {
+    margin-bottom: 20px;
+}
+
+.compact .login-heading {
+    margin-bottom: 16px;
+}
+
+.compact h1 {
+    font-size: 25px;
+}
+
+.compact .intro {
+    margin-top: 5px;
+}
+
+.compact form {
+    gap: 12px;
+}
+
+.compact .field {
+    display: grid;
+    gap: 5px;
+}
+
+.compact .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.compact label {
+    margin-top: 0;
+}
+
+.compact input {
+    height: 40px;
+}
+
+.compact button {
+    min-height: 42px;
+    margin-top: 4px;
+}
+
+.compact .error-message {
+    margin-top: 12px;
+}
+
+@media (max-width: 480px) {
+    .compact .field-row {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,21 @@
+1. css for login page
+2. views/admin stexcel dashboard.php 
+3. login controllerum stugel ete 0ic mec a , mtnel dashboard, hakarak depqum notif wrong login or password, u cuyc tal inputneri tak
+
+////
+
+1. refresh button, add aracnery cuyc tal inputic nerqevum
+Տնային առաջադրանք։1․ Բոլոր կատեգորիաները ավելացնել dashboard.php ֆայլում և այտեղ յուրաքանչյուր կատեգորիայի համար լինի Update և Delete կոճակներ։ 2․ Գրել Delete կոճակի համար ajax, model-ում մեթոդ և controller-ում  նույնպես առանձին մեթոդ։
+
+/////
+1․հօme.php -ում տպել կատեգորիաները։Նաև ունենալ HomeController User-ի համար, որի միջոցով կցուցադրեք home.php file-ը: home.php էջում կլինի կոճակ, որին սեղմելիս կցուցադրի այդ պահին սեղմած կատեգորիաների ապրանքները։
+2․ Ստեղծել User-ի համար products.php և ProductsController.php, որտեղ կտպեք տվյալ կատեգորիայի ապրանքներ։ Նշեմ, որ, և կատեգորիաների, և ապրանքնրի համար UserModel-ում պետք է ունենաք մեթոդներ, որոնց միջոցով տվյալների բազայից կստանք տվյալ
+ները
+
+
+////
+
+Տնային
+Առաջադրանք   
+Ստեղծել CartController․php, որտեղ կլինի handleRequest և addItem մեթոդը։ addItem մեթոդում կլինի գրված cart աղյուսակ ավելացնելու լոգիկան։ Ունենալ products.php-ֆայլում add to cart կոճակ, որը արժեքները կուղարկի ajax-ի միջոցով CartController։
+
